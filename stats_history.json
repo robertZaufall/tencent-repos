@@ -26246,12 +26246,12 @@
         "Tencent/AI-Infra-Guard": {
           "forks": 887,
           "pushed_at": "2026-12-11T06:32:03Z",
-          "stars": 8010
+          "stars": 8011
         },
         "Tencent/AngelSlim": {
-          "forks": 207,
-          "pushed_at": "2026-11-30T03:05:04Z",
-          "stars": 1868
+          "forks": 208,
+          "pushed_at": "2026-12-21T11:50:28Z",
+          "stars": 1869
         },
         "Tencent/AngelSpec": {
           "forks": 47,
@@ -26264,9 +26264,9 @@
           "stars": 762
         },
         "Tencent/BrowserSkill": {
-          "forks": 840,
+          "forks": 839,
           "pushed_at": "2026-12-18T13:17:54Z",
-          "stars": 11167
+          "stars": 11174
         },
         "Tencent/CognitiveKernel-Pro": {
           "forks": 55,
@@ -26281,7 +26281,7 @@
         "Tencent/Hippy": {
           "forks": 1001,
           "pushed_at": "2026-12-14T16:07:59Z",
-          "stars": 8556
+          "stars": 8555
         },
         "Tencent/KsanaLLM": {
           "forks": 46,
@@ -26289,17 +26289,17 @@
           "stars": 557
         },
         "Tencent/LoopForge": {
-          "forks": 1002,
-          "pushed_at": "2026-12-21T03:42:48Z",
-          "stars": 6982
+          "forks": 1007,
+          "pushed_at": "2026-12-21T10:04:26Z",
+          "stars": 6997
         },
         "Tencent/MMKV": {
-          "forks": 2003,
-          "pushed_at": "2026-12-21T02:30:13Z",
+          "forks": 2004,
+          "pushed_at": "2026-12-21T09:00:24Z",
           "stars": 18787
         },
         "Tencent/MedicalNet": {
-          "forks": 476,
+          "forks": 478,
           "pushed_at": "2026-10-13T09:10:26Z",
           "stars": 2293
         },
@@ -26316,12 +26316,12 @@
         "Tencent/Shadow": {
           "forks": 1340,
           "pushed_at": "2026-10-19T02:48:38Z",
-          "stars": 7786
+          "stars": 7785
         },
         "Tencent/SkillHone": {
           "forks": 20,
           "pushed_at": "2026-11-04T17:41:15Z",
-          "stars": 206
+          "stars": 207
         },
         "Tencent/TAD_Sim": {
           "forks": 120,
@@ -26361,17 +26361,17 @@
         "Tencent/WeChatReading": {
           "forks": 21,
           "pushed_at": "2026-12-21T05:07:38Z",
-          "stars": 316
+          "stars": 317
         },
         "Tencent/WeKnora": {
-          "forks": 5707,
+          "forks": 5713,
           "pushed_at": "2026-12-19T00:58:24Z",
-          "stars": 39745
+          "stars": 39775
         },
         "Tencent/WeMM-Embedding": {
           "forks": 131,
           "pushed_at": "2026-12-16T07:10:04Z",
-          "stars": 1987
+          "stars": 1988
         },
         "Tencent/WeMM-Video": {
           "forks": 19,
@@ -26381,7 +26381,7 @@
         "Tencent/WePocketModel": {
           "forks": 28,
           "pushed_at": "2026-12-18T06:26:23Z",
-          "stars": 1320
+          "stars": 1321
         },
         "Tencent/WeSmartFlow": {
           "forks": 12,
@@ -26391,16 +26391,16 @@
         "Tencent/WeVisOne-VL": {
           "forks": 120,
           "pushed_at": "2026-11-24T07:28:04Z",
-          "stars": 1419
+          "stars": 1422
         },
         "Tencent/YOLO-Master": {
           "forks": 163,
-          "pushed_at": "2026-12-21T04:49:05Z",
+          "pushed_at": "2026-12-21T08:47:42Z",
           "stars": 815
         },
         "Tencent/cherry-markdown": {
           "forks": 591,
-          "pushed_at": "2026-12-21T03:35:26Z",
+          "pushed_at": "2026-12-21T09:50:11Z",
           "stars": 4951
         },
         "Tencent/digitalhuman": {
@@ -26421,12 +26421,12 @@
         "Tencent/lemon-cleaner": {
           "forks": 802,
           "pushed_at": "2026-11-19T02:40:21Z",
-          "stars": 6390
+          "stars": 6392
         },
         "Tencent/libpag": {
           "forks": 539,
-          "pushed_at": "2026-12-21T06:01:15Z",
-          "stars": 5839
+          "pushed_at": "2026-12-21T08:12:07Z",
+          "stars": 5840
         },
         "Tencent/loli_profiler": {
           "forks": 95,
@@ -26436,21 +26436,21 @@
         "Tencent/ncnn": {
           "forks": 4582,
           "pushed_at": "2026-12-21T06:12:44Z",
-          "stars": 24220
+          "stars": 24224
         },
         "Tencent/omi": {
-          "forks": 1259,
+          "forks": 1260,
           "pushed_at": "2026-12-08T07:53:51Z",
           "stars": 13290
         },
         "Tencent/openclaw-weixin": {
           "forks": 190,
           "pushed_at": "2026-11-20T09:29:07Z",
-          "stars": 1111
+          "stars": 1112
         },
         "Tencent/puerts": {
           "forks": 872,
-          "pushed_at": "2026-12-21T05:14:18Z",
+          "pushed_at": "2026-12-21T09:19:49Z",
           "stars": 6284
         },
         "Tencent/rapidjson": {
@@ -26465,17 +26465,17 @@
         },
         "Tencent/spring-cloud-tencent": {
           "forks": 511,
-          "pushed_at": "2026-12-18T09:26:09Z",
+          "pushed_at": "2026-12-21T10:04:57Z",
           "stars": 3296
         },
         "Tencent/tdesign": {
           "forks": 348,
-          "pushed_at": "2026-12-17T04:36:58Z",
-          "stars": 4157
+          "pushed_at": "2026-12-21T11:41:52Z",
+          "stars": 4156
         },
         "Tencent/tdesign-flutter": {
           "forks": 191,
-          "pushed_at": "2026-12-21T03:07:30Z",
+          "pushed_at": "2026-12-21T11:38:04Z",
           "stars": 1248
         },
         "Tencent/tdesign-miniprogram": {
@@ -26510,7 +26510,7 @@
         },
         "Tencent/tdesign-vue-next": {
           "forks": 656,
-          "pushed_at": "2026-12-20T11:00:28Z",
+          "pushed_at": "2026-12-21T10:24:26Z",
           "stars": 2222
         },
         "Tencent/tdesign-vue-next-starter": {
@@ -26530,7 +26530,7 @@
         },
         "Tencent/tgfx": {
           "forks": 137,
-          "pushed_at": "2026-12-21T06:09:24Z",
+          "pushed_at": "2026-12-21T07:50:17Z",
           "stars": 1627
         },
         "Tencent/tinker": {
@@ -26559,9 +26559,9 @@
           "stars": 317
         },
         "Tencent/wcdb": {
-          "forks": 1502,
+          "forks": 1504,
           "pushed_at": "2026-12-20T08:54:19Z",
-          "stars": 11682
+          "stars": 11681
         },
         "Tencent/westore": {
           "forks": 475,
@@ -26570,8 +26570,8 @@
         },
         "Tencent/workbuddy-bench": {
           "forks": 66,
-          "pushed_at": "2026-12-20T16:26:05Z",
-          "stars": 505
+          "pushed_at": "2026-12-21T09:19:06Z",
+          "stars": 507
         },
         "Tencent/workrally": {
           "forks": 29,
@@ -26581,7 +26581,7 @@
         "Tencent/wujie": {
           "forks": 685,
           "pushed_at": "2026-12-16T07:26:46Z",
-          "stars": 5076
+          "stars": 5075
         }
       }
     }
