@@ -568,6 +568,7 @@ def cluster_repo(repo: dict[str, Any]) -> Cluster:
         "tencentkona-8": "languages-jdks-devtools",
         "tencentkona-11": "languages-jdks-devtools",
         "biny": "languages-jdks-devtools",
+        "qtaf": "languages-jdks-devtools",
         "bqlog": "languages-jdks-devtools",
         "loli_profiler": "languages-jdks-devtools",
         # Evidence 2026-10-30: rapidjson (C++ SAX/DOM JSON parser/generator library)
