@@ -396,6 +396,25 @@ def baseline_snapshot(history: dict[str, Any], now: datetime, days: int) -> dict
 def fetch_repositories(client: GitHubClient, org: str, min_stars: int, pushed_cutoff: datetime) -> list[dict[str, Any]]:
     query = f"org:{org} stars:>={min_stars} pushed:>={pushed_cutoff.date().isoformat()} fork:false archived:false"
     repos = fetch_search_repositories(client, query, pushed_cutoff)
+    # The search index can omit qualifying org repos (seen with Tencent/QTAF),
+    # so union the search results with the complete org repository listing.
+    seen = {repo["full_name"].lower() for repo in repos}
+    page = 1
+    while True:
+        data, _ = client.request(f"/orgs/{org}/repos", {"type": "public", "per_page": 100, "page": page})
+        if not data:
+            break
+        for item in data:
+            if item.get("fork") or item.get("archived") or not item.get("pushed_at"):
+                continue
+            if item.get("stargazers_count", 0) < min_stars or iso_to_datetime(item["pushed_at"]) < pushed_cutoff:
+                continue
+            if item["full_name"].lower() not in seen:
+                seen.add(item["full_name"].lower())
+                repos.append(normalize_repo(item))
+        if len(data) < 100:
+            break
+        page += 1
     repos = [repo for repo in repos if repo["stars"] >= min_stars]
     repos.sort(key=lambda repo: repo["stars"], reverse=True)
     return repos
