@@ -457,6 +457,18 @@ def fetch_search_repositories(client: GitHubClient, query: str, pushed_cutoff: d
     return repos
 
 
+# Fallback descriptions used only while a repository's GitHub description is
+# empty. Derived from each repository's own README (checked 2026-12-31); Chinese
+# README text is translated into English. An upstream description takes precedence.
+README_DESCRIPTION_FALLBACKS: dict[str, str] = {
+    "ksanallm": "KsanaLLM is a high performance and easy-to-use engine for LLM inference and serving.",
+    "openclaw-weixin": "OpenClaw's Weixin channel plugin. Connect an OpenClaw Gateway to Weixin with QR-code login and receive and send messages through the Weixin backend.",
+    "tmagic-editor": "TMagic is a visual page-building platform using the Vue 3.0 Composition API and written in TypeScript.",
+    "wechatreading": "WeRead Skills for AI agents: search for books, view bookshelves, import HTML or Markdown files, export notes, query reading statistics, and browse friends' reading activity.",
+    "workbuddy-bench": "WorkBuddy Bench is a benchmark for evaluating coding agents on real-world work.",
+}
+
+
 def normalize_repo(item: dict[str, Any]) -> dict[str, Any]:
     license_info = item.get("license") or {}
     license_spdx = license_info.get("spdx_id") if isinstance(license_info, dict) else None
@@ -466,7 +478,7 @@ def normalize_repo(item: dict[str, Any]) -> dict[str, Any]:
         "name": item.get("name", ""),
         "full_name": item.get("full_name", ""),
         "url": item.get("html_url", ""),
-        "description": item.get("description") or "",
+        "description": item.get("description") or README_DESCRIPTION_FALLBACKS.get(str(item.get("name", "")).lower(), ""),
         "language": item.get("language") or "Mixed",
         "topics": item.get("topics") or [],
         "stars": int(item.get("stargazers_count") or 0),
